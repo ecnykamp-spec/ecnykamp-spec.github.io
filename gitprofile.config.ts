@@ -41,7 +41,7 @@ const CONFIG = {
           link: '',
         },
         {
-          title: ''
+          title: '',
           description:
             '',
           imageUrl:
