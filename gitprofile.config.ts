@@ -29,7 +29,6 @@ const CONFIG = {
       },
     },
     external: {
-      header: '',
       // To hide the `External Projects` section, keep it empty.
 
   },
