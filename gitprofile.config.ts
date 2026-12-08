@@ -33,6 +33,7 @@ const CONFIG = {
       // To hide the `External Projects` section, keep it empty.
 
   },
+  },
   seo: { title: '', description: '', imageURL: '' },
   social: {
     linkedin: '',
