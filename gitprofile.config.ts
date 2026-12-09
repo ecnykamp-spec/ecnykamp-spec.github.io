@@ -58,7 +58,7 @@ const CONFIG = {
   },
   resume: {
     fileUrl:
-      'https://docs.google.com/document/d/1jyByvfIMuzF7SrKFPYATKoeR8_JTkpbBUm7gHMJvfGA/edit?tab=t.0', // Empty fileUrl will hide the `Download Resume` button.
+      '', // Empty fileUrl will hide the `Download Resume` button.
   },
   skills: [
     'OpenRefine',
