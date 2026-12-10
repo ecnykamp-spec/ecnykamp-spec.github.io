@@ -29,7 +29,6 @@ const CONFIG = {
       },
     },
     external: {
-      // To hide the `External Projects` section, keep it empty.
       header: 'My Projects',
       // To hide the `External Projects` section, keep it empty.
       projects: [
@@ -50,7 +49,7 @@ const CONFIG = {
           link: 'https://example.com',
         },
       ],
-  },
+    },
   },
   seo: { title: '', description: '', imageURL: '' },
   social: {
