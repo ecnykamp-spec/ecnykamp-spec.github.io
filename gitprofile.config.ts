@@ -37,7 +37,7 @@ const CONFIG = {
           description:
             'My Resume',
           imageUrl:
-            'https://drive.google.com/file/d/1Zh0sCvs0F_5NcmjPACrhS-gBoqn9Vimx/view?usp=sharing',
+            'https://freeicon.com/cdn-cgi/image/width=512,quality=80,format=auto,fit=contain/https://storage.freeicon.com/free-summary-icon-tvLE7AH4rgyQ',
           link: 'https://docs.google.com/document/d/1jyByvfIMuzF7SrKFPYATKoeR8_JTkpbBUm7gHMJvfGA/edit?usp=sharing',
         },
         {
