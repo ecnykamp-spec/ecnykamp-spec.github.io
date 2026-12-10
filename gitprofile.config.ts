@@ -45,7 +45,7 @@ const CONFIG = {
           description:
             'My final project for Data1000',
           imageUrl:
-            'https://freeicon.com/cdn-cgi/image/width=512,quality=80,format=auto,fit=contain/https://storage.freeicon.com/free-database-icon-4l8k_RmI4LlS',
+            'https://freeicon.com/cdn-cgi/image/width=512,quality=80,format=auto,fit=contain/https://storage.freeicon.com/free-chart-pie-icon-fzczLfxIz_Yj',
           link: 'https://docs.google.com/document/d/1-tGv-IAL8G7dCaznEu9AoOtN5sLD3yzCjsXqktK_EWU/edit?usp=sharing',
         },
       ],
