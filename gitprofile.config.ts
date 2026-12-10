@@ -33,20 +33,20 @@ const CONFIG = {
       // To hide the `External Projects` section, keep it empty.
       projects: [
         {
-          title: 'Project Name',
+          title: 'Resume',
           description:
-            'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut.',
+            'My Resume',
           imageUrl:
-            'https://img.freepik.com/free-vector/illustration-gallery-icon_53876-27002.jpg',
-          link: 'https://example.com',
+            'https://drive.google.com/file/d/1Zh0sCvs0F_5NcmjPACrhS-gBoqn9Vimx/view?usp=sharing',
+          link: 'https://docs.google.com/document/d/1jyByvfIMuzF7SrKFPYATKoeR8_JTkpbBUm7gHMJvfGA/edit?usp=sharing',
         },
         {
-          title: 'Project Name',
+          title: 'Data1000 final project',
           description:
-            'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut.',
+            'My final project for Data1000',
           imageUrl:
             'https://img.freepik.com/free-vector/illustration-gallery-icon_53876-27002.jpg',
-          link: 'https://example.com',
+          link: 'https://docs.google.com/document/d/1-tGv-IAL8G7dCaznEu9AoOtN5sLD3yzCjsXqktK_EWU/edit?usp=sharing',
         },
       ],
     },
